@@ -34,7 +34,7 @@ flowchart LR
 ## 环境要求
 
 1. 支持 Agent Skills 与内置 `image_gen` 的 Codex 环境。
-2. 另行安装 `runninghub-seedance-video` Skill，用于视频报价、提交、查询和下载。
+2. 另行安装兼容的 `runninghub-seedance-video` Skill，用于视频报价、提交、查询和下载。该 Provider 适配 Skill 不包含在本仓库中；缺少它时仍可完成拉片、规格、分镜、元素图和关键帧阶段，但不能提交视频任务。
 3. 如需生成视频，准备 RunningHub 企业级-共享 API Key，并保存到环境变量 `RUNNINGHUB_API_KEY` 或本机配置文件；不要提交到 Git 仓库。
 4. 可选安装 `ffmpeg`，用于镜头拼接与音频合成。
 
@@ -120,4 +120,3 @@ Skill 会按以下顺序推进：
 ## License
 
 本项目使用 [MIT License](LICENSE)。第三方模型、平台、媒体素材及生成结果仍受各自条款与适用法律约束。
-
