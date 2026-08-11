@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.p12
+*.pfx
+outputs/
+shots/
+audio/
+export/
+
